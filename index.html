@@ -61,7 +61,6 @@ h2{font:700 clamp(1.7rem,4vw,2.3rem)/1.1 var(--head);letter-spacing:-.02em;margi
 .projects{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
 .proj{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:6px;padding:1.5rem;transition:opacity .3s,filter .3s}
 .proj[data-kind="web"]{--c:var(--web)} .proj[data-kind="ml"]{--c:var(--ml)}
-body[data-lens="web"] .proj[data-kind="ml"],body[data-lens="ml"] .proj[data-kind="web"]{opacity:.45;filter:saturate(.4)}
 .proj h3{font:700 1.4rem var(--head);margin:0 0 .25rem}
 .kind{color:var(--c);font-weight:600;font-size:.95rem;margin:0 0 .75rem}
 .proj p{margin:0 0 1rem;color:var(--muted)}
@@ -75,7 +74,6 @@ body[data-lens="web"] .proj[data-kind="ml"],body[data-lens="ml"] .proj[data-kind
 .skills{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
 .group{padding:1.25rem 0;transition:opacity .3s}
 .group h3{font:700 1.15rem var(--head);margin:0 0 .6rem}
-body[data-lens="web"] .group[data-kind="ml"],body[data-lens="ml"] .group[data-kind="web"]{opacity:.45}
 .group[data-kind="web"] h3{color:var(--web)} .group[data-kind="ml"] h3{color:var(--ml)}
 .group p{margin:0;color:var(--muted)}
 
@@ -113,7 +111,7 @@ small{display:block;margin-top:2.5rem;color:var(--muted)}
         <button type="button" data-set="web" aria-pressed="true">Full-stack</button>
         <button type="button" data-set="ml" aria-pressed="false">Machine learning</button>
       </div>
-      <span class="toggle-note">Pick a lens to highlight the matching work and skills.</span>
+      <span class="toggle-note">Pick a lens to change the headline and accent color.</span>
       <div class="cta">
         <a class="btn primary" href="#work">See my projects</a>
         <a class="btn" href="https://github.com/murahariakhila" target="_blank" rel="noopener">GitHub</a>
